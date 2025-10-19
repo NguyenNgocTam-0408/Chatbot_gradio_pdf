@@ -1,0 +1,10 @@
+gradio
+pypdf2
+pandas
+langchain
+langchain-community
+langchain-huggingface
+langchain-google-genai
+sentence-transformers
+faiss-cpu
+python-dotenv
